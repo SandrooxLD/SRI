@@ -13,10 +13,59 @@ http://www.josedomingo.org/pledin/2011/10/ejemplos-del-modulo-rewrite-en-apache-
 
 ### Ejemplo 1: Reescribir URL
 
+Primeramente para hacer esto debemos habilitar el módulo Rewrite deberemos poner el siguiente comando:
+
+```
+sudo a2enmod rewrite
+```
+
+<img width="721" height="78" alt="image" src="https://github.com/user-attachments/assets/91b59133-f97c-4e40-8205-7970d924de4c" />
+
+Hacemos un systemctl restart apache 2 y a continuación entraremos en el fichero de configuración 
+
+<img width="753" height="53" alt="image" src="https://github.com/user-attachments/assets/ab1f2a03-6998-4f94-812a-0d0c6e42a197" />
+
+Y escribiremos las siguientes lineas:
+
+<Directory /var/www/html>
+  Options FollowSymLinks
+  RewriteEngine ON
+  RewriteRule ^operacion.html$ operacion.php
+</Directory>
+
+<img width="436" height="115" alt="image" src="https://github.com/user-attachments/assets/018389f4-2037-42b0-95cf-abebfa0b444a" />
+
+Ahora nos vamos al navegador y ponemos: http://localhost/operacion.html?op=suma&op1=6&op2=8
+
+<img width="738" height="141" alt="image" src="https://github.com/user-attachments/assets/4b506a42-12e5-4dca-a187-5626b48694ce" />
+
+Y veremos que si nos envía correctamente
+
 ### Ejemplo 2: Cambiar la extensión de los ficheros
 
+Para poder hacer esto tenemos que entrar en el fichero de configuración y escribir las siguientes lineas:
+
+<Directory /var/www/html>
+  Options FollowSymLinks
+  RewriteEngine ON
+  RewriteRule ^(.+)\.do$ /$1.html [nc]
+</Directory>
+
+Pero esto puede ser penalizado por los motores de búsqueda ya que podemos acceder a la misma página con dos URL distintas, así que para solucionar esto podemos hacer una redirección, añadimos lo siguiente:
+
+<Directory /var/www/html>
+  Options FollowSymLinks
+  RewriteEngine ON
+  RewriteRule ^(.+)\.do$ /$1.html [r, nc]
+</Directory>
+
+<img width="402" height="119" alt="image" src="https://github.com/user-attachments/assets/17d4a681-d237-469b-807d-c4fd8bd85f17" />
+
+Luego de editar esto reiniciamos el servicio de apache para aplicar los cambios y ya estaría, ahora si escribimos en el navegador http://localhost/operacion.do nos redirigirá a http://localhost/operacion.html, pero si como en mi caso hemos quitado la regla anterior para poner esta, operacion.htnl no existe
 
 ### Ejemplo 3: Crear URL amigables
+
+
 
 ### Ejemplo 4: Acortar URL
 
