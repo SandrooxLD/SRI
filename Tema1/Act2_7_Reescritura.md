@@ -99,13 +99,47 @@ Luego si buscamos la URL con id:
 
 Lo que debería de aparecer:
 
-<img width="592" height="232" alt="image" src="https://github.com/user-attachments/assets/8f2b98cc-82e0-47e6-8c65-c627b5e909d7" />
+<img width="847" height="194" alt="image" src="https://github.com/user-attachments/assets/a969890c-3f55-46d4-be3f-156ef95a5746" />
+
 
 ### Ejemplo 5: Uso del RewriteCond
 
-### Ejemplo 6: URL amigables con WordPress
+La directiva RewriteCond nos permite especificar una condición que si se cumple se ejecuta la directiva RewriteRule posterior. Se pueden poner varias condiciones con RewriteCond, en este caso cuando se cumplen todas se ejecuta la directiva RewriteRule posterior.
 
+Como vemos en la documentación podemos preguntar por varios parámetros , entre los que destacamos los siguientes:
 
+%{HTTP_USER_AGENT}: Información del cliente que accede. Ejemplo:
+
+```
+RewriteCond %{HTTP\_USER\_AGENT} ^Mozilla
+RewriteRule ^/$ /index.max.html [L]
+RewriteCond %{HTTP\_USER\_AGENT} ^Lynx
+RewriteRule ^/$ /index.min.html [L]
+RewriteRule ^/$ /index.html [L]
+```
+
+%{QUERY_STRING}: Guarda la cadena de parámetros de una URL dinámica. Por ejemplo:
+
+```
+RewriteCond %{QUERY_STRING} lang=(.*)
+RewriteRule ^index\.php$ /%1/$1
+```
+
+%{REMOTE_ADDR}: Dirección de destino. Por ejemplo puedo denegar el acceso a una dirección:
+
+```
+RewriteCond %{REMOTE_ADDR} 145.164.1.8
+RewriteRule ^(.*)$ / [R,NC,L]
+```
+
+%{HTTP_REFERER}: Guarda la URL que accede a nuestra página y %{REQUEST_URI} guarda la URI, URL sin nombre de dominio. Podemos evitar el Hot_Linking, o uso de recursos de tu servidor desde otra web.
+
+```
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^http://(www\.)?dominio\.com/ [NC]
+RewriteCond %{REQUEST_URI} !hotlink\.(gif|png) [NC]
+RewriteRule .*\.(gif|jpg|png)$ http://www.dominio.com/image/hotlink.png [NC]
+```
 
 Nota: Si no utilizas ficheros .htaccess, incluye las directivas de reescritura dentro de la directiva “directory” correspondiente, tal como se muestra a continuación:
 <Directory /var/www/html>
