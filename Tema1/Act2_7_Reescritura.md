@@ -83,9 +83,23 @@ Ahora para probarlo reiniciamos apache y ponemos http://localhost/resta/15/10
 
 ### Ejemplo 4: Acortar URL
 
-Para acortar la URL
+Aclaro que no tengo acceso al archivo de buscar, así que documento como se haría
 
+Para acortar la URL deberemos volver a editar el archivo de configuración de apache y añadir una última línea:
 
+<img width="774" height="155" alt="image" src="https://github.com/user-attachments/assets/7d1f75ce-ffc6-432d-83b1-c9987f85b46a" />
+
+Ahora añadimos el google.com para que encuentre ya que no tenemos el archivo de buscar:
+
+<img width="781" height="176" alt="image" src="https://github.com/user-attachments/assets/cb160e0b-29cf-46d2-b15f-2e5ae291fc1d" />
+
+Luego si buscamos la URL con id:
+
+<img width="603" height="172" alt="image" src="https://github.com/user-attachments/assets/e565164d-ffc1-4608-9aa1-27e195363918" />
+
+Lo que debería de aparecer:
+
+<img width="592" height="232" alt="image" src="https://github.com/user-attachments/assets/8f2b98cc-82e0-47e6-8c65-c627b5e909d7" />
 
 ### Ejemplo 5: Uso del RewriteCond
 
