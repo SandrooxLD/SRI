@@ -65,9 +65,27 @@ Luego de editar esto reiniciamos el servicio de apache para aplicar los cambios 
 
 ### Ejemplo 3: Crear URL amigables
 
+Para crear URL amigables tenemos que añadir las siguientes líneas en el fichero de configuración y escribir las siguientes líneas:
+
+<Directory /var/www/html>
+  Options FollowSymLinks
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^([a-z]+)/([0-9]+)/([0-9]+)$ /operacion.php?op=$1&op1=$2&op2=$3
+</Directory>
+
+<img width="724" height="129" alt="image" src="https://github.com/user-attachments/assets/4d53d7cd-718a-495f-94a5-64b86f885d4b" />
+
+Ahora para probarlo reiniciamos apache y ponemos http://localhost/resta/15/10
+
+<img width="784" height="184" alt="image" src="https://github.com/user-attachments/assets/7d79c063-a4ec-4aaa-969b-e17b117c5e5e" />
 
 
 ### Ejemplo 4: Acortar URL
+
+Para acortar la URL
+
+
 
 ### Ejemplo 5: Uso del RewriteCond
 
