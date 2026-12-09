@@ -4,9 +4,11 @@ https://www.youtube.com/watch?v=DuSURHrZG6I
 
 Act 1:
 ¿Quién, dónde y cuándo se crea el primer servidor web?
+
     • Lo creó Tim Berners-Lee
     • En el CERN, Suiza, Usando un ordenador NeXTcube
     • Se crea entre 1990 y 1991, contando su publicación
+	
 Act 2:
 ¿Qué es pila de protocolos usados por http?
 Es la pila de protocolos TCP/IP, que consta de la capa de aplicación,la capa de trtansporte, la capa de red y la capa de enlace/física
