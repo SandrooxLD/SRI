@@ -1,10 +1,6 @@
 # SRI
 ![jojo](joseph-joseph-joestar.gif)
 
-Hola
-[fichero1](/Tema0_Intro/fich1)
-
-
 
 ## Tema 0
 
