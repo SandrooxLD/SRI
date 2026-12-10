@@ -18,13 +18,13 @@
 |---------------------|----------------------|
 | [Act1](/Tema1/Act2_1_Apache.md) |  Practica Apache 1 |
 | [Act2](/Tema1/Act2_2_Instalacion_Pila.md) |  Instalación Pila |
-| [fichero3](/Tema1/Act2_3_Directivas_basicas.md) |  Directivas básicas |
-| [fichero4](/Tema1/Act2_4_Directivas_basicas2.md) |  Directivas básicas 2 |
-| [fichero5](/Tema1/Act2_5_Apache.md) |  Practica Apache 5 |
-| [fichero6](/Tema1/Act2_6_regex.md) |  Expresiones regulares |
-| [fichero7](/Tema1/Act2_7_Reescritura.md) |  Reescritura |
-| [fichero8](/Tema1/.md) |  VirtualHost |
-| [fichero9](/Tema1/.md) |  Authentication |
-| [fichero9.1](/Tema1/.md) |  Authentication Digest |
-| [fichero9.2](/Tema1/.md) |  Authentication Mysql |
-| [fichero10](/Tema1/.md) |  SSL |
+| [Act3](/Tema1/Act2_3_Directivas_basicas.md) |  Directivas básicas |
+| [Act4](/Tema1/Act2_4_Directivas_basicas2.md) |  Directivas básicas 2 |
+| [Act5](/Tema1/Act2_5_Apache.md) |  Practica Apache 5 |
+| [Act6](/Tema1/Act2_6_regex.md) |  Expresiones regulares |
+| [Act7](/Tema1/Act2_7_Reescritura.md) |  Reescritura |
+| [Act8](/Tema1/.md) |  VirtualHost |
+| [Act9](/Tema1/.md) |  Authentication |
+| [Act9.1](/Tema1/.md) |  Authentication Digest |
+| [Act9.2](/Tema1/.md) |  Authentication Mysql |
+| [Act10](/Tema1/.md) |  SSL |
